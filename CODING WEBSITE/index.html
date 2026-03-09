@@ -1,0 +1,86 @@
+<!DOCTYPE html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Org. Mahasiswa Keo Tengah | Profesional & Transparan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-900">Mhs Keo Tengah</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#beranda" class="hover:text-blue-600">Beranda</a>
+                <a href="#keuangan" class="hover:text-blue-600">Keuangan</a>
+                <a href="#proker" class="hover:text-blue-600">Proker</a>
+                <a href="#" class="bg-blue-900 text-white px-4 py-2 rounded-lg">Gabung</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="beranda" class="bg-blue-900 text-white py-20 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-4">Integritas & Solidaritas</h1>
+        <p class="text-xl opacity-80 mb-8">Wadah Komunikasi Mahasiswa Asal Keo Tengah, Maumere.</p>
+        <a href="#keuangan" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full transition duration-300">Lihat Transparansi Kas</a>
+    </header>
+
+    <section id="keuangan" class="container mx-auto px-6 py-16">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-8">
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900">Pengelolaan Kas & Keuangan</h2>
+                <p class="text-gray-600">Laporan real-time untuk transparansi organisasi.</p>
+            </div>
+            <div class="mt-4 md:mt-0">
+                <span class="text-sm bg-green-100 text-green-700 px-3 py-1 rounded-full font-semibold">Status: Terverifikasi Bendahara</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-600">
+                <p class="text-sm text-gray-500 uppercase font-bold">Total Saldo Kas</p>
+                <h3 class="text-3xl font-bold text-blue-900" id="total-saldo">Rp 0</h3>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-green-500">
+                <p class="text-sm text-gray-500 uppercase font-bold">Total Pemasukan (Bulan ini)</p>
+                <h3 class="text-2xl font-bold text-green-600" id="total-masuk">Rp 0</h3>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-red-500">
+                <p class="text-sm text-gray-500 uppercase font-bold">Total Pengeluaran</p>
+                <h3 class="text-2xl font-bold text-red-600" id="total-keluar">Rp 0</h3>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead class="bg-gray-100 border-b border-gray-200">
+                        <tr>
+                            <th class="px-6 py-4 font-bold uppercase text-xs text-gray-600">Tanggal</th>
+                            <th class="px-6 py-4 font-bold uppercase text-xs text-gray-600">Keterangan</th>
+                            <th class="px-6 py-4 font-bold uppercase text-xs text-gray-600">Kategori</th>
+                            <th class="px-6 py-4 font-bold uppercase text-xs text-gray-600 text-right">Jumlah</th>
+                            <th class="px-6 py-4 font-bold uppercase text-xs text-gray-600 text-center">Bukti</th>
+                        </tr>
+                    </thead>
+                    <tbody id="finance-body" class="divide-y divide-gray-100">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12 text-center">
+        <p class="mb-4">&copy; 2026 Organisasi Mahasiswa Keo Tengah - Maumere.</p>
+        <div class="flex justify-center space-x-6 text-2xl opacity-75">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
